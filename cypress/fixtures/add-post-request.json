@@ -1,0 +1,13 @@
+{
+  "createPostRequest": {
+    "title": "foo",
+    "body": "bar",
+    "userId": 1
+  },
+  "editPostRequest": {
+    "id": 10,
+    "title": "foo updated",
+    "body": "bar updated",
+    "userId": 1
+  }
+}
