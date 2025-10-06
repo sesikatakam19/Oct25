@@ -9,7 +9,7 @@ export default defineConfig({
     viewportHeight: 900,
     viewportWidth: 1400,
     defaultCommandTimeout: 10000,
-    specPattern: 'cypress/e2e/**/*.feature',
+    specPattern: 'cypress/e2e/features/**/*.feature',
     supportFile: 'cypress/support/e2e.ts',
     async setupNodeEvents(on, config) {
       await addCucumberPreprocessorPlugin(on, config);

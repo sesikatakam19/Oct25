@@ -21,6 +21,9 @@ After successfully install, run any of the following to execute tests
    npx prettier --check .
    npx prettier --write .
 
+4. To run tests parallel
+**npm run e2e-prallel**
+
 Other Information:
 
 - The api endpoint is fake and response is not saved on server
